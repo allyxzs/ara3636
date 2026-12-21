@@ -1,0 +1,33 @@
+{
+ "n": 3636,
+ "name": "Forests & Woodland Trails Scale & Distance Calculator",
+ "function": "converts map measurements for forest trails: real distance and area from the scale you type in",
+ "palette": "#4ade80",
+ "layout": "dial",
+ "port": 36360,
+ "defaults": [
+  8.0,
+  25000.0,
+  40.0,
+  1.0
+ ],
+ "result": [
+  2.0,
+  250.0,
+  2.5,
+  2.5
+ ],
+ "inputs": [
+  "Map distance (cm)",
+  "Scale denominator (1:x, enter x)",
+  "Map area (cm2)",
+  "Sheets"
+ ],
+ "outputs": [
+  "Real distance (km)",
+  "Meters per map cm",
+  "Real area (km2)",
+  "Total area, all sheets (km2)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M60 10 L88 52 H70 L96 86 H24 L50 52 H32Z\" fill=\"#4ade80\"/><path d=\"M60 86 V108\" stroke=\"#4ade80\" stroke-width=\"9\"/></svg>"
+}
